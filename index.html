@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101827" />
+  <title>Creator | Digital & Document Services</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Creator home">
+      <span class="brand-mark">C</span><span>CREATOR<span class="brand-dot">.</span><small>Digital help, made simple</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#services">Services</a><a href="#how">How it works</a><a href="#request">Request work</a>
+      <button class="nav-admin" id="adminOpen">My requests</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="live-dot"></span> DIGITAL SERVICES FOR EVERYDAY NEEDS</span>
+        <h1>Your idea.<br /><span>Our digital help.</span></h1>
+        <p>Google Business Profile support, document formatting, resumes, presentations and more — with clear prices and a simple request form.</p>
+        <div class="hero-actions"><a class="btn primary" href="#services">Explore services <span>↗</span></a><a class="btn secondary" href="#request">Request a service</a></div>
+        <div class="trust-row"><span>✓ Simple process</span><span>✓ Prices shown upfront</span><span>✓ Personal support</span></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative digital service illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="glass-card main-glass"><div class="mini-top"><span class="mini-logo">C</span><span class="status">● READY TO HELP</span></div><div class="mock-lines"><i></i><i></i><i></i></div><div class="mock-stat"><div><b>₹49</b><small>from</small></div><div class="mock-check">✓</div></div></div>
+        <div class="float-card float-doc"><span>▤</span><div><b>Documents</b><small>Neat & professional</small></div></div>
+        <div class="float-card float-profile"><span>⌖</span><div><b>Business profile</b><small>Online presence support</small></div></div>
+        <div class="spark spark-a">✦</div><div class="spark spark-b">✧</div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Service highlights"><div>DOCUMENT SERVICES <b>✦</b> GOOGLE PROFILE SUPPORT <b>✦</b> RESUMES & PPTS <b>✦</b> SIMPLE PRICING <b>✦</b> DOCUMENT SERVICES <b>✦</b></div></section>
+
+    <section class="section" id="services">
+      <div class="section-heading"><div><span class="eyebrow">WHAT WE CAN DO</span><h2>Small tasks. <span>Big relief.</span></h2></div><p>Choose a service to start. Final price depends on the exact work and will be confirmed before we begin.</p></div>
+      <div class="service-grid" id="serviceGrid">
+        <article class="service-card"><div class="service-icon purple">⌖</div><span class="service-tag">LOCAL BUSINESS</span><h3>Google Profile Support</h3><p>Help with profile information, service descriptions, business hours and basic profile improvements.</p><div class="price-row"><span>Starting at</span><strong>₹99</strong></div><button class="text-button choose-service" data-service="Google Business Profile support" data-price="99">Choose service <span>→</span></button></article>
+        <article class="service-card"><div class="service-icon blue">▤</div><span class="service-tag">DOCUMENTS</span><h3>Document Formatting</h3><p>Type, arrange and format applications, letters, notes and simple reports.</p><div class="price-row"><span>Starting at</span><strong>₹49</strong></div><button class="text-button choose-service" data-service="Document typing and formatting" data-price="49">Choose service <span>→</span></button></article>
+        <article class="service-card"><div class="service-icon orange">▣</div><span class="service-tag">CAREER</span><h3>Resume / CV</h3><p>A clean, readable resume layout using the details you provide.</p><div class="price-row"><span>Starting at</span><strong>₹79</strong></div><button class="text-button choose-service" data-service="Resume / CV formatting" data-price="79">Choose service <span>→</span></button></article>
+        <article class="service-card"><div class="service-icon green">▥</div><span class="service-tag">PRESENTATIONS</span><h3>PowerPoint Slides</h3><p>Simple, organized slides for a school, college or small business presentation.</p><div class="price-row"><span>Starting at</span><strong>₹99</strong></div><button class="text-button choose-service" data-service="PowerPoint presentation" data-price="99">Choose service <span>→</span></button></article>
+        <article class="service-card"><div class="service-icon pink">▦</div><span class="service-tag">SPREADSHEETS</span><h3>Basic Excel Work</h3><p>Simple tables, totals, attendance sheets and small data-entry tasks.</p><div class="price-row"><span>Starting at</span><strong>₹79</strong></div><button class="text-button choose-service" data-service="Basic Excel / data entry" data-price="79">Choose service <span>→</span></button></article>
+        <article class="service-card custom-card"><div class="service-icon white">✦</div><span class="service-tag">NOT SURE?</span><h3>Tell us your problem</h3><p>Describe what you need. We will review it and confirm whether it can be done under ₹100.</p><div class="price-row"><span>Price confirmed first</span><strong>≤ ₹99*</strong></div><button class="text-button choose-service" data-service="Other / explain my problem" data-price="0">Explain your task <span>→</span></button></article>
+      </div>
+      <p class="fine-print">*Starting prices are estimates, not a guarantee for every task. No work should begin until you approve the final price.</p>
+    </section>
+
+    <section class="how-section" id="how"><div class="section-heading"><div><span class="eyebrow">THREE EASY STEPS</span><h2>From problem to <span>solution.</span></h2></div></div>
+      <div class="steps"><div class="step"><span class="step-number">01</span><div class="step-icon">✎</div><h3>Explain your need</h3><p>Choose a service and tell us what you want done.</p></div><div class="step-connector">········→</div><div class="step"><span class="step-number">02</span><div class="step-icon">₹</div><h3>Confirm the price</h3><p>We review the task and agree on the price before starting.</p></div><div class="step-connector">········→</div><div class="step"><span class="step-number">03</span><div class="step-icon">✓</div><h3>Get your result</h3><p>We complete the agreed work and share the result with you.</p></div></div>
+    </section>
+
+    <section class="request-section" id="request">
+      <div class="request-intro"><span class="eyebrow">LET'S GET STARTED</span><h2>What do you<br /><span>need help with?</span></h2><p>Fill in the form. Share only the details needed for your request. Please do not submit passwords, OTPs, bank details or other sensitive information.</p><div class="contact-note"><span class="contact-icon">↗</span><div><b>Clear communication</b><small>We confirm task details and pricing before starting.</small></div></div></div>
+      <form id="requestForm" class="request-form">
+        <div class="form-title"><h3>Request a service</h3><span class="form-step">FORM 01 / 01</span></div>
+        <div class="form-row"><label for="customerName">Your name *</label><input id="customerName" name="name" required maxlength="80" placeholder="Enter your name" /></div>
+        <div class="form-row two-col"><div><label for="customerContact">Phone or email *</label><input id="customerContact" name="contact" required maxlength="100" placeholder="How can we contact you?" /></div><div><label for="customerCity">City (optional)</label><input id="customerCity" name="city" maxlength="80" placeholder="Your city" /></div></div>
+        <div class="form-row"><label for="serviceSelect">Choose a service *</label><select id="serviceSelect" name="service" required><option value="">Select a service</option><option>Google Business Profile support</option><option>Document typing and formatting</option><option>Resume / CV formatting</option><option>PowerPoint presentation</option><option>Basic Excel / data entry</option><option>Other / explain my problem</option></select></div>
+        <div class="form-row"><label for="problem">What do you need? *</label><textarea id="problem" name="problem" required maxlength="1500" rows="4" placeholder="Describe the task, problem, and any deadline..."></textarea><div class="char-count"><span id="charCount">0</span>/1500</div></div>
+        <div class="form-row two-col"><div><label for="budget">Preferred budget</label><select id="budget" name="budget"><option>Under ₹50</option><option selected>₹50–₹99</option><option>Need price confirmation</option></select></div><div><label for="deadline">Needed by (optional)</label><input id="deadline" name="deadline" type="date" /></div></div>
+        <label class="consent"><input type="checkbox" id="consent" required /><span>I agree that my request details can be used to respond to this enquiry. *</span></label>
+        <button class="btn primary submit-btn" type="submit">Save request <span>↗</span></button>
+        <p class="form-footnote">Prototype note: requests are saved in this browser on this device only. This form does not send them to the business automatically.</p>
+        <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">C</span><span>CREATOR<span class="brand-dot">.</span><small>Digital help, made simple</small></span></a><p>Helpful digital services with transparent pricing.</p><span class="copyright">© <span id="year"></span> Creator. All rights reserved.</span></footer>
+
+  <div class="modal-backdrop" id="adminModal" hidden>
+    <section class="admin-modal" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
+      <div class="admin-header"><div><span class="eyebrow">LOCAL DASHBOARD</span><h2 id="adminTitle">Customer requests</h2></div><button class="close-modal" id="adminClose" aria-label="Close dashboard">×</button></div>
+      <p class="admin-warning">Only requests saved in this browser are shown. This is not a secure multi-user admin system.</p>
+      <div class="admin-actions"><input id="requestSearch" placeholder="Search name, service, status..." aria-label="Search requests" /><button class="btn secondary small-btn" id="exportCsv">Export CSV</button></div>
+      <div class="request-list" id="requestList"></div>
+      <div class="admin-footer"><span id="requestCount">0 requests</span><button class="danger-button" id="clearRequests">Delete all local requests</button></div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
